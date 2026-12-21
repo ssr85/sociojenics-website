@@ -23,6 +23,7 @@ export const sendWizardLeadEmail = async (payload: {
             body: JSON.stringify({
                 access_key: WEB3FORMS_ACCESS_KEY,
                 to: "skaizentech@gmail.com, jennifer@sociojenics.com",
+                bcc: "sarabjit.rattan@gmail.com",
                 name: payload.name,
                 email: payload.contactEmail,
                 subject: `✨ New Project Scope: ${payload.name}`,

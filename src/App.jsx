@@ -8,9 +8,14 @@ import Industries from './components/Industries'
 import Contact from './components/Contact'
 import CTABanner from './components/CTABanner'
 import HomeSuccessStories from './components/HomeSuccessStories'
+import PartnersTestimonials from './components/PartnersTestimonials'
 import Footer from './components/Footer'
 import SuccessStories from './pages/SuccessStories'
 import ContactPage from './pages/ContactPage'
+import AboutPage from './pages/AboutPage'
+import FaqPage from './pages/FaqPage'
+import BlogPage from './pages/BlogPage'
+import BlogPostPage from './pages/BlogPostPage'
 import NotFound from './pages/NotFound'
 import ScrollToTop from './components/ScrollToTop'
 import TrackingLine from './components/TrackingLine'
@@ -33,6 +38,7 @@ function HomePage() {
         <CTABanner />
         <Industries />
         <HomeSuccessStories />
+        <PartnersTestimonials />
         <Contact hideFormOnMobile />
       </main>
       <Footer />
@@ -47,7 +53,11 @@ function App() {
       <TrackingLine />
       <Routes>
         <Route path="/" element={<HomePage />} />
+        <Route path="/about" element={<AboutPage />} />
         <Route path="/success-stories" element={<SuccessStories />} />
+        <Route path="/faq" element={<FaqPage />} />
+        <Route path="/blog" element={<BlogPage />} />
+        <Route path="/post/:slug" element={<BlogPostPage />} />
         <Route path="/contact" element={<ContactPage />} />
         <Route path="*" element={<NotFound />} />
       </Routes>

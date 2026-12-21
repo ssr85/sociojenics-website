@@ -34,8 +34,10 @@ const Footer = () => {
                     <div className="flex flex-col gap-3">
                         <p className="text-white font-semibold mb-2">Navigation</p>
                         <a href="/#services" className="hover:text-accent-pink transition-colors">Services</a>
-                        <a href="/#industries" className="hover:text-accent-pink transition-colors">Sectors</a>
+                        <Link to="/about" className="hover:text-accent-pink transition-colors">About</Link>
                         <Link to="/success-stories" className="hover:text-accent-pink transition-colors">Success Stories</Link>
+                        <Link to="/blog" className="hover:text-accent-pink transition-colors">Blog</Link>
+                        <Link to="/faq" className="hover:text-accent-pink transition-colors">FAQ</Link>
                     </div>
                     <div className="flex flex-col gap-3">
                         <p className="text-white font-semibold mb-2">Connect</p>

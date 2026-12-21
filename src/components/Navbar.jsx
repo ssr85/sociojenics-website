@@ -42,8 +42,10 @@ const Navbar = () => {
     const navLinks = [
         { type: 'section', label: 'Home', hash: 'hero' },
         { type: 'section', label: 'Services', hash: 'services' },
+        { type: 'link', label: 'About', to: '/about' },
         { type: 'link', label: 'Successes', to: '/success-stories' },
-        { type: 'section', label: 'Sectors', hash: 'industries' },
+        { type: 'link', label: 'Blog', to: '/blog' },
+        { type: 'link', label: 'FAQ', to: '/faq' },
         { type: 'link', label: 'Contact', to: '/contact' },
     ]
 
