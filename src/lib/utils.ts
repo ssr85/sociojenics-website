@@ -1,7 +1,9 @@
-import { cn as sharedCn } from "@shared/ui";
+import { clsx, type ClassValue } from "clsx";
+import { twMerge } from "tailwind-merge";
 
 /**
- * Standard 'cn' utility wrapper for Sociojenics_.
- * Bridges to the centralized @shared/ui asset while maintaining backward compatibility.
+ * Standard 'cn' utility for Sociojenics_.
  */
-export const cn = sharedCn;
+export function cn(...inputs: ClassValue[]) {
+  return twMerge(clsx(inputs));
+}
