@@ -1,9 +1,19 @@
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { ArrowRight } from 'lucide-react'
+import { ArrowRight, ChevronLeft, ChevronRight } from 'lucide-react'
 import { articlesData } from '../data/articlesData'
 
 const HomeBlogSection = () => {
-  const latestArticles = articlesData.slice(0, 3)
+  const [startIndex, setStartIndex] = useState(0)
+  const total = articlesData.length
+  const visibleCount = Math.min(3, total)
+
+  const handlePrev = () => setStartIndex((prev) => (prev - 1 + total) % total)
+  const handleNext = () => setStartIndex((prev) => (prev + 1) % total)
+
+  const visibleArticles = Array.from({ length: visibleCount }, (_, i) => {
+    return articlesData[(startIndex + i) % total]
+  })
 
   return (
     <section className="py-24 px-6 border-t border-white/5">
@@ -17,16 +27,41 @@ const HomeBlogSection = () => {
               Latest from the Blog
             </h2>
           </div>
-          <Link
-            to="/blog"
-            className="inline-flex items-center gap-2 text-sm font-semibold text-accent-pink hover:underline"
-          >
-            View All Blogs <ArrowRight size={16} />
-          </Link>
+
+          <div className="flex items-center gap-4">
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={handlePrev}
+                aria-label="Previous blog post"
+                className="w-10 h-10 rounded-full glass border border-white/10 hover:border-accent-pink/50 flex items-center justify-center transition-colors"
+              >
+                <ChevronLeft size={18} />
+              </button>
+              <span className="text-xs text-text-secondary tabular-nums min-w-[3rem] text-center">
+                {startIndex + 1} / {total}
+              </span>
+              <button
+                type="button"
+                onClick={handleNext}
+                aria-label="Next blog post"
+                className="w-10 h-10 rounded-full glass border border-white/10 hover:border-accent-pink/50 flex items-center justify-center transition-colors"
+              >
+                <ChevronRight size={18} />
+              </button>
+            </div>
+
+            <Link
+              to="/blog"
+              className="inline-flex items-center gap-2 text-sm font-semibold text-accent-pink hover:underline"
+            >
+              View All Blogs <ArrowRight size={16} />
+            </Link>
+          </div>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {latestArticles.map((article) => (
+          {visibleArticles.map((article) => (
             <Link
               key={article.slug}
               to={`/post/${article.slug}`}
