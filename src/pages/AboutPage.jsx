@@ -59,7 +59,7 @@ const AboutPage = () => {
                 <img
                   src="/media/portfolio/jennifer.jpg"
                   alt="Jennifer Ahluwalia — Founder of Sociojenics"
-                  className="w-full h-[420px] object-cover rounded-2xl"
+                  className="w-full h-[420px] object-cover object-top rounded-2xl"
                 />
               </div>
             </motion.div>
