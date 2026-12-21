@@ -3,70 +3,240 @@ export const articlesData = [
     "slug": "how-to-start-marketing-your-early-childhood-education-center-online-in-2024-25",
     "title": "How to start online marketing for your early childhood education center in 2024-25?",
     "cover": "/media/articles/asset-40.jpeg",
-    "excerpt": "",
-    "blocks": []
+    "excerpt": "Are you struggling to implement effective marketing strategies and attract more families to enroll their children in your early childhood education program?",
+    "blocks": [
+      "Are you struggling to implement effective marketing strategies and attract more families to enroll their children in your early childhood education program?",
+      "Here's how I have helped many preschools get a website, use the power of SEO and also use various other marketing initiatives to drive traffic to their website and convert views to clients.",
+      "Today, I'll be sharing all my proven marketing strategies that I have used in the last seven years to help preschools, daycares and kindergartens build their brand online.",
+      "When you are newly launching your daycare or preschool brand on social media, advertising in the first year is essential to establish your brand presence, reach your target audience, and drive enrollment growth, aligning with your business goal of becoming a trusted and recognized provider of quality childcare and education in our community.",
+      "Starting to market your early childhood education center online can be a great way to reach potential parents and families in your community.",
+      "Here are some steps to get started:",
+      "Create a Professional Website: Design a user-friendly website that showcases your center's mission, curriculum, facilities, staff, and any unique features or programs you offer. Include contact information and a way for parents to inquire about enrollment.",
+      "Search Engine Optimization (SEO): Optimize your website content with relevant keywords related to early childhood education, your location, and specific programs you offer. This will help your website rank higher in search engine results when parents are looking for childcare options in your area.",
+      "Content Marketing: Create informative and engaging content related to early childhood education that can be shared on your website blog, social media channels, or through email newsletters. This could include articles, tips for parents, educational resources, and updates about your center.",
+      "Social Media Marketing: Create profiles on popular social media platforms like Facebook, Instagram, and Twitter. Share photos and videos of your center, staff, and activities to showcase the quality of care and education you provide. Engage with parents and followers by responding to comments and messages promptly.",
+      "Online Advertising: Consider using online advertising platforms like Google Ads or Facebook Ads to target parents in your area who may be searching for childcare options or have expressed interest in early childhood education. You can set parameters such as location, age, and interests to reach your target audience.",
+      "Local Directories and Review Sites: Ensure your center is listed on local directories such as Google My Business, Yelp, and childcare-specific directories. Encourage satisfied parents to leave positive reviews, as this can boost your credibility and attract more families.",
+      "Email Marketing: Collect email addresses from interested parents and use email marketing to share updates, upcoming events, enrollment specials, and other relevant information about your center. Personalize your emails to make them more engaging and relevant to each recipient.",
+      "Partnerships and Collaborations: Build partnerships with local businesses, schools, pediatricians, and community organizations to promote your center. Offer to host events or workshops related to early childhood education or collaborate on marketing campaigns to reach a wider audience.",
+      "Website Analytics and Tracking: Use tools like Google Analytics to track website traffic, user behavior, and the effectiveness of your online marketing efforts. Analyze the data regularly to identify areas for improvement and adjust your strategies accordingly.",
+      "Consistency and Patience: Building a strong online presence and attracting new families takes time and consistent effort. Stay patient and keep refining your marketing strategies based on feedback and results.",
+      "Start enrolling in 2024-25!!! Don't wait for things to happen, go and make them happen for your early learning center.",
+      "Need help to manage your online marketing?",
+      "Sociojenics.com is a DFY digital marketing service provider. We work with preschools, daycares and we specialize in creating content since 2018. Send us an email and we will schedule a call with you to discuss a FREE marketing strategy plan for your brand."
+    ]
   },
   {
     "slug": "what-is-brand-awareness-and-why-is-it-important",
     "title": "What is Brand Awareness and Why is it Important?",
     "cover": "/media/articles/asset-39.png",
-    "excerpt": "",
-    "blocks": []
+    "excerpt": "I recently came across a conversation where brand awareness was labeled as just another \"vanity metric,\" and honestly, it broke my heart. 💔",
+    "blocks": [
+      "I recently came across a conversation where brand awareness was labeled as just another \"vanity metric,\" and honestly, it broke my heart. 💔",
+      "As someone who is passionate about building brands, I feel compelled to share why brand awareness is far more than surface-level numbers. It’s not just about likes or impressions - it’s about connection, trust, and the foundation of lasting relationships.",
+      "So let's dive into it, what is brand awareness?",
+      "Brand awareness is the extent to which consumers recognize and are familiar with a brand, encompassing several key aspects. It includes recognition, which is the ability to identify a brand by its name, logo, or other elements, often influenced by advertising and word of mouth. Recall refers to how easily consumers can remember a brand when thinking about a specific product category, while familiarity indicates the level of knowledge and comfort they have with a brand, which can significantly influence purchasing decisions. Additionally, brand awareness involves the associations consumers make - both positive and negative - shaping their overall perception.",
+      "Ultimately, brand awareness is crucial for businesses as it lays the groundwork for customer loyalty, engagement, and sales; higher brand awareness typically leads to increased trust, making consumers more likely to choose that brand over competitors.",
+      "Here are a few reasons why brand awareness truly matters:",
+      "Building Trust: When consumers recognize a brand, they feel more comfortable engaging with it. Familiarity breeds trust, which is essential in today’s crowded marketplace.",
+      "Influencing Decisions: Studies show that people are more likely to choose brands they know. Brand awareness significantly impacts purchasing decisions, turning casual browsers into loyal customers.",
+      "Fostering Loyalty: Brands that are top-of-mind often see higher customer retention rates. When consumers have positive associations with a brand, they’re more inclined to come back for repeat purchases.",
+      "Driving Engagement: High brand awareness leads to better engagement with marketing efforts. People love to share and recommend brands they recognize, expanding reach organically.",
+      "Supporting New Launches: Think about it—when a brand you know introduces something new, you’re likely to take a closer look. Strong awareness can make or break product launches.",
+      "Cost-Effective Marketing: Recognizable brands often enjoy lower customer acquisition costs. When people are already familiar with you, marketing becomes more efficient and effective.",
+      "Enhancing Brand Equity: Ultimately, strong brand awareness boosts brand equity. Brands that are well-known can command higher prices and enjoy greater market share, leading to better sales outcomes.",
+      "Let’s shift the narrative!",
+      "Brand awareness isn’t just a metric - it’s the heartbeat of successful marketing. It lays the groundwork for every interaction and every sale that follows.",
+      "I invite you all to reconsider how we view brand awareness in our strategies.",
+      "Let’s champion the brands we love and understand the true value they bring to our lives and businesses. 💪✨",
+      "If your brand needs help with creating an identity on digital platforms - contact us www.sociojenics.com or reach us at jennifer@sociojenics.com - Your Digital Marketing Partner"
+    ]
   },
   {
     "slug": "why-good-branding-matters-for-any-business",
     "title": "Why Good Branding Matters for Any Business?",
     "cover": "/media/articles/asset-38.png",
-    "excerpt": "",
-    "blocks": []
+    "excerpt": "Trying to figure our how to impress your customers to buy your products and services? Here's a simple & long lasting formula to create an impression!",
+    "blocks": [
+      "Trying to figure our how to impress your customers to buy your products and services? Here's a simple & long lasting formula to create an impression!",
+      "Recently, I took a friend grocery shopping at Sam's Groceria (their tagline is so simple yet so catchy - \"Your Local Friendly Grocer\" .. reminded me of Spiderman) in Kuala Lumpur. She had just moved to the city and was eager to explore local brands. As we wandered through the aisles, we reached the frozen section, where she needed some cheese and other items. Since she was new to the area, I was happy to help her navigate the choices.",
+      "However, my friend decided to branch out and try some unfamiliar brands. What surprised me was how she made her selections, she chose based on the visual appeal of the packaging. Each brand's design and presentation spoke volumes to her. She gravitated towards the products that looked modern and well-crafted, instantly attracted to the vibrant colors and sleek designs.",
+      "This experience highlighted how important first impressions are in branding. My friend was making snap judgments based solely on aesthetics, something many consumers do today. While her ultimate experience with the products would come later, that initial attraction was crucial in shaping her choices.",
+      "Her experience reminded me that in today’s market, the face value of a brand can significantly influence purchasing decisions. This is why investing in strong, eye-catching branding is essential for businesses. If a brand can create an inviting and appealing identity, it not only captures attention but also sets the stage for building lasting customer relationships.",
+      "In a crowded marketplace, it's often the brands that present themselves beautifully that stand out and earn trust—just like the ones my friend chose. This reinforces the idea that in branding, first impressions truly matter.",
+      "Think of branding like a first impression - it’s often all people have to go on when deciding whether to engage with a business. Just as you might be drawn to a well-dressed person at a party, consumers are attracted to visually appealing brand identities.",
+      "A small investment in this area can yield significant returns, helping businesses stand out amidst the noise.",
+      "Consider how Gen Z approaches brands. They tend to judge new businesses with the same scrutiny they apply to established giants like Apple or Nike. Imagine walking into a café that has a sleek, modern design and Instagram-worthy aesthetics - it instantly feels more appealing than a cluttered, outdated spot ( does the term \"Instagrammable\" ring a bell?).",
+      "This isn't just about being “pretty”, it’s about creating an emotional connection through visual storytelling.",
+      "A strong brand identity can evoke feelings of trust and excitement, encouraging customers to choose one brand over another.",
+      "For example, think about how Coca-Cola and its iconic red and white logo evoke feelings of nostalgia and happiness. Now, picture a new beverage brand trying to compete with a logo that looks like it was thrown together in a hurry. Even if the new drink tastes amazing, it might struggle to attract attention simply because it's branding doesn’t resonate or inspire confidence.",
+      "Consistency plays a crucial role, too. Just as a band needs to have a signature sound, a brand must maintain a cohesive identity across all platforms. Regularly updating branding elements while keeping the core message intact helps reinforce that identity.",
+      "A brand that is visually consistent, whether on social media or packaging, builds recognition and loyalty.",
+      "Ultimately, a thoughtful approach to branding isn’t just about looking good, it’s about making a connection with consumers who crave authenticity.",
+      "By investing in a strong, aesthetically pleasing brand identity, businesses can position themselves as serious contenders, even in a market dominated by larger brands.",
+      "Just like a standout outfit can make a lasting impression at a gathering, a great brand can leave a mark in the minds of consumers.",
+      "IF YOU'VE LIKED THIS POST YOU MIGHT ALSO LIKE THE CONTENT I CREATE ON LINKEDIN AND INSTAGRAM PLATFORMS:",
+      "LinkedIn: https://www.linkedin.com/in/sociojenics/",
+      "Instagram: https://www.linkedin.com/in/sociojenics/",
+      "www.sociojenics.com Let's connect if your brand needs an upgrade!"
+    ]
   },
   {
     "slug": "batching-content-for-social-media-the-best-trick-to-save-time",
     "title": "How to batch create content and save time: Social Media Content Creation Tips",
     "cover": "/media/articles/asset-51.jpeg",
-    "excerpt": "",
-    "blocks": []
+    "excerpt": "One of my favorite tasks's as a content creator is batching content. If you are a social media content creator you will understand where I am coming from, but for my entrepreneurs ...",
+    "blocks": [
+      "Ready to up your content planning game?",
+      "One of my favorite tasks's as a content creator is batching content. If you are a social media content creator you will understand where I am coming from, but for my entrepreneurs who find themselves struggling to plan content last minute, not knowing what to post - Well, I hear ya!",
+      "Batching content is a technical term Social Media content professionals use, which means we schedule content in advance and are prepared with content to be posted on all platforms. Content batching is a productivity technique where you create all of your captions and visual content in advance instead of panicking at the last minute and running out of content ideas. for example: instead of spreading one hour on planning, creating, and publishing one Instagram post, you'll spend that hour writing or \"batching\" an entire week of captions and create visuals.",
+      "Lacking a structure or format to create a strategy will cost your business, hence I highly recommend you have an effective content strategy in place and start batching your content. This will help you create more content in less time and with less overall stress, effort, and procrastination.",
+      "When you start to batch your content, take time to brainstorm ideas. Set time aside to get creative. Choose the best time of your day and start writing all your ideas. Here's a tip: Ask yourself, What do your clients/customers always ask about? How can I announce about the new sales or special offer designed to seel? What should I communicate to my audience about my business? This should help you get started with topics to create strategic content for your audience.",
+      "Once you are done with content creation, save it under google or excel sheet and start creating compelling visuals. Set aside time in your calendar and schedule all your posts.",
+      "There you go - your content calendar is ready. Easy peasy!!!",
+      "Did you like this content creation trick?",
+      "Save your time using this trick and invest in utilizing it to focus on your business growth.",
+      "Need some help getting started with batching your content - drop me an email and I can help you create social media content as per your niche/business requirements.",
+      "Email"
+    ]
   },
   {
     "slug": "how-my-freelance-business-has-thrived-through-a-competitive-market-how-yours-can-too",
     "title": "How my freelance business has thrived through a competitive market & how yours can too!",
     "cover": "/media/articles/asset-48.jpg",
-    "excerpt": "",
-    "blocks": []
+    "excerpt": "This year I’ll be hitting the milestone of three years as a freelance business owner, and a social media marketer.",
+    "blocks": [
+      "This year I’ll be hitting the milestone of three years as a freelance business owner, and a social media marketer.",
+      "In today's fiercely competitive business landscape, I found myself grappling with the challenge of not only surviving but thriving in a market saturated with alternatives. My journey took an exciting turn when I discovered the transformative power of social media. In this blog post, I want to share how harnessing the potential of social media platforms helped my business not just stay afloat but soar to new heights.",
+      "First and foremost, social media emerged as a game-changer by providing a cost-effective marketing solution that allowed me to target specific demographics and engage with potential customers. The journey kicked off with a positive surge as I realized that social media offered a cost-effective, high-impact marketing solution. Through platforms like Facebook, Instagram, and LinkedIn, I found the perfect stage to craft captivating content and launch strategic campaigns. The beauty of it all was that we could reach a vast global audience without breaking the bank. Our brand presence swelled, and we witnessed the growth of a community of enthusiastic followers, radiating positive vibes in the highly competitive market.",
+      "But that was just the beginning of our positivity-infused transformation. Social media unraveled a wealth of data and insights into customer behavior and trends. We embraced the data-driven mindset and swiftly adapted to the ever-changing market. By meticulously analyzing user feedback and data, we made informed decisions, refined our product offerings, and adjusted our marketing strategies on the fly. This dynamic approach allowed us to stay ahead of the curve, consistently infusing our business with positive energy.",
+      "One of the most uplifting aspects of our social media journey was the direct connection it facilitated with our cherished customers. The warmth of these interactions not only underlined our commitment to exceptional customer service but also helped us address concerns promptly. The positive vibes we shared with our customers nurtured an unwavering sense of loyalty.",
+      "It's not just about surviving; it's about thriving in today's competitive market. With its cost-effective marketing, data-driven insights, and uplifting direct customer engagement, social media has been the key to our success. So, if you're an entrepreneur seeking to elevate your business and bask in the glow of positivity, consider exploring the boundless possibilities that social media offers. Your journey to thriving in the vibrant market may just be one click away!",
+      "More info on our website: www.sociojenics.com",
+      "Need help? DM us @sociojenics on Instagram to enquire about our social media packages."
+    ]
   },
   {
     "slug": "working-as-a-freelancer-a-rewarding-experience",
     "title": "Working as a Freelancer: A rewarding experience.",
     "cover": "/media/articles/asset-52.png",
-    "excerpt": "",
-    "blocks": []
+    "excerpt": "Have you ever thought of freelancing? The rise of the digital era has increased the demand for freelancing jobs and resulted in many people opting for freelancing in 2021. Accordin...",
+    "blocks": [
+      "Have you ever thought of freelancing? The rise of the digital era has increased the demand for freelancing jobs and resulted in many people opting for freelancing in 2021. According to recent data, US & UK are among the top countries with the highest number of freelancer jobs in the world. Organizations now prefer hiring freelancers (on a contract basis) over hiring a full-time employee over specific skills that help them reduce their hiring & training costs.",
+      "Freelancing has been the most rewarding experience for me, it entails a great deal of freedom, individuality, and a choice over my future. Kudos to high-speed internet, Wi-Fi, video, and chat services; as a freelancer, I now live in an international destination and work with brands across the globe. Not to mention the perks of earning and beings my own boss.",
+      "I moved to Malaysia in 2018 and started working as a freelance digital marketer and content creator for an Advertising agency. After working for them for over two years, I decided to start my own business and Sociojenics happened! I am so proud of this decision that now when I look back at my 10-year career in Human Resources, I feel why didn't I think of this earlier.",
+      "Here's the good news: You could still start your freelancing business without any experience or money. All you need is a passion to learn and a good internet connection. Identify your interest and start learning a skill. I learned video editing skills on YouTube and trust me my first client was someone I found on Instagram (where I was creating content to attract an audience to subscribe to my YouTube Channel). You know what they say, \"With the right mindset you can achieve everything.\"",
+      "I have definitely come far and enjoying this fulfilling journey. Now, I work from an apartment in Kuala Lumpur for US brands while looking out of the window onto a beautiful view of the Petronas towers. This is truly blissful!",
+      "If you are someone who is wondering how to start working as a freelancer, I would love to share some essential tips and tricks for kicking off your freelance career with confidence. Stay tuned for my next blog on this topic - Subscribe today!"
+    ]
   },
   {
     "slug": "wake-up-every-morning-with-a-smile-p-s-the-grinch-could-benefit-too",
     "title": "Affirmations to create a positive morning experience everyday.",
     "cover": "/media/articles/asset-49.png",
-    "excerpt": "",
-    "blocks": []
+    "excerpt": "Mornings can be challenging. If you are someone who wakes up at 6 am and has a list of chores to get done and get ready for work, I salute you! That kind of morning routine can def...",
+    "blocks": [
+      "Mornings can be challenging. If you are someone who wakes up at 6 am and has a list of chores to get done and get ready for work, I salute you! That kind of morning routine can definitely be intimidating, but it may surprise you that all you need to do to get in a happy mood is to read morning affirmations to turn your morning from feeling groggy to feeling bright.",
+      "The way you wake up in the morning can set you up for the day 🥱.",
+      "If you experience that your mind is racing immediately after you wake up, or if it's in a state of anxiety then this could be a sign - you are setting yourself up for a difficult day. There are ways you can calm those racing thoughts and give yourself a chance on improving your day by doing these small activities as soon as you wake up.",
+      "Have a glass of water and try and get some fresh air. 🙂 Don't rush in to do any tasks for the first 10-15 minutes of your day. Relax your mind and breath.",
+      "I have often been told that I have great morning energy and many have asked me how to get that going. Thought of sharing some tips with you all and help you get out of bed with a smile. Common' don't be a grinch and just try it out! 😀",
+      "Start your day by focusing on the good, it could be as small as being grateful for a new day, also, that doesn't mean you neglect your life problems or ignore reality, it simply means to have a positive outlook toward your day🥰.",
+      "Having an optimistic attitude in the morning will help you set yourself in a positive mood. Remind yourself that, you are born to be happy, and work toward making your day happier.🤗",
+      "Here are a few affirmations that you could read to get that motivation going.",
+      "Positive Morning Affirmations",
+      "I am Loved! So, so loved!",
+      "I am radiant",
+      "I deserve to ask for my needs",
+      "I am talented & intelligent",
+      "My voice & opinion MATTER!",
+      "I am releasing all that is not in alignment with me",
+      "I am worthy of exciting beginnings",
+      "I will always attract good energy",
+      "I have the strength to go through any obstacle",
+      "I am grateful for everything I have and deserve everything I need.",
+      "Reading positive affirmations first thing in the morning helps your mind to set the mood for the rest of the day, it just feels right!",
+      "Let go of that grinch energy and embrace positive thoughts.🤗"
+    ]
   },
   {
     "slug": "6-reasons-why-you-must-take-that-vacation-break",
     "title": "Breaks are good: Here's why you MUST take time off for yourself to relax.",
     "cover": "/media/articles/asset-53.png",
-    "excerpt": "",
-    "blocks": []
+    "excerpt": "The thumb rule to have a work-life-balance is to take regular vacation breaks!",
+    "blocks": [
+      "The thumb rule to have a work-life-balance is to take regular vacation breaks!",
+      "As much as I love what I do as a freelance social media marketer, in my first year I wasn't keen on taking a break (given it was during the pandemic, I didn't really have the liberty either!) and that really didn't work in my favor. I tried my best to do everything and handle all aspects of my business on my own, firstly because I wanted to learn and secondly I was unsure how long would I sustain. I was that freelancer who was available 8 AM to 11 PM and replied to every message that I received, it caused burn outs and creativity blocks which I ignored at first. My creativity suffered and I started to lose enthusiasm.",
+      "So here's what I learnt in my first year as a freelancer - the thumb rule to be happier and efficient is to take vacation breaks. Acknowledging the signs of burn out is the right thing to do. The first sign of burn out is - feeling overwhelmed. For me, a sure sign of overwhelm is that I lose focus and get distracted easily and get a tight feeling build in my chest!",
+      "If you are feeling overwhelmed and having thoughts that you can't keep up with your work or your personal life, then it's time take accountability for yourself. It's okay to go on a holiday - you deserve it. Tell this to yourself and STOP feeling guilty about going on a vacation.",
+      "If you are in a creative field the last thing you want is to experience a creativity block. Taking breaks lowers stress and resets your body, it's like restarting you computer for better performance by boosting productivity in the process. Taking short breaks during the day may not have that impact as going on a long holiday and cutting off from work completely. Try it!",
+      "So take that vacation you've been postponing and travel to your favorite destination. I hope this blog convinces you to go on that well deserved break. It can be hard to maintain a work-life-balance when you are new in your career and are trying to make ends meet but remember that your health must always be your priority. Hope this blog encourages you to go on a holiday and rebuild your energy!"
+    ]
   },
   {
     "slug": "template-the-ultimate-guide-to-writing-the-ultimate-guide",
     "title": "Embracing Change: A Gratitude Journey in the World of Digital Marketing",
     "cover": "/media/articles/asset-41.jpeg",
-    "excerpt": "",
-    "blocks": []
+    "excerpt": "Stepping out of my comfort zone wasn't easy, but it was possible!",
+    "blocks": [
+      "Stepping out of my comfort zone wasn't easy, but it was possible!",
+      "I'm glad I gathered courage and did what it took for me to quit my 9-5 job and start my business.",
+      "My gratitude knows no bounds for the journey I've embarked on as a digital marketer and entrepreneur.",
+      "As I sit down to reflect on my journey as a digital marketer, I can't help but feel an overwhelming sense of gratitude for the three key elements that have propelled me into this new chapter of my life.",
+      "The decision to step away from the familiar confines of my role as an Account Manager at a advertising agency, Kuala Lumpur MY in 2018-19 was undoubtedly a leap of faith, but it marked the beginning of a creative and fulfilling adventure that I am forever thankful for.",
+      "Here's more,",
+      "#1: Overcoming Imposter Syndrome and Embracing Change",
+      "#2: Mission: Making Clients Happy & Fulfilling Their Needs",
+      "#3: Thanking Those Who Chose Sociojenics",
+      "#1: Overcoming Imposter Syndrome and Embracing Change",
+      "Leaving the security of a stable job was a daunting prospect, but it was also an opportunity to embrace change and explore new beginnings. The decision to start my own business, Sociojenics, stemmed from a deep-seated desire to create a space where I could share my creative gifts with others. This journey has taught me the invaluable lesson that sometimes, stepping out of our comfort zones is the only way to discover our true potential.",
+      "In the world of digital marketing, where trends evolve rapidly, being adaptable is not just a skill but a necessity. The ability to pivot, adapt, and welcome change with open arms has been a driving force behind the success of Sociojenics. As I navigate the ever-evolving landscape of digital marketing, I am grateful for the courage to embark on this journey and for the growth and learning that change has brought into my life.",
+      "#2: On a Mission to Make Clients Happy & Fulfill their Needs",
+      "At the heart of Sociojenics lies a commitment to making our clients not just satisfied, but genuinely happy by supporting them in achieving what they cannot accomplish as digital marketers themselves. Digital marketing is more than just a service; it's about understanding the unique needs and aspirations of each client and crafting strategies that go beyond expectations.",
+      "I am grateful for the opportunity to work closely with clients, understanding their visions, and translating them into impactful digital campaigns. Every success story of a satisfied client is a testament to the dedication and hard work put in by the Sociojenics team. The joy of seeing a client's business thrive in the digital realm is immeasurable and is a constant reminder of why I chose this path.",
+      "#3: Thanking those who chose Sociojenics as their digital partner",
+      "A heartfelt thank you goes out to every individual and business that has chosen Sociojenics as their digital marketing partner. Your trust in our services fuels our passion and dedication to delivering exceptional results. The relationships we've built with our clients go beyond business transactions; they are partnerships built on trust, transparency, and a shared commitment to success.",
+      "To our clients, I express my deepest gratitude for allowing Sociojenics to be a part of your digital journey. Your success is our success, and we are committed to continually exceeding your expectations in the coming years.",
+      "A Call to Let Go of Fear and Dive into a New Year of Possibilities",
+      "As I look ahead to the future, I am filled with excitement and determination to grow Sociojenics tenfold in the coming year. The path to success is not without its challenges, but it's essential to acknowledge that fear is often the only thing holding us back from achieving our dreams.",
+      "To those who are contemplating a leap of faith or are hesitant to pursue their passions, I encourage you to let go of the fear that's holding you back. Embrace change, seek new beginnings, and step into the unknown with confidence. The new year is a blank canvas waiting to be painted with the vibrant colors of your dreams and aspirations.",
+      "In conclusion, my gratitude knows no bounds for the journey I've embarked on as a digital marketer and entrepreneur.",
+      "Embracing change, making clients happy, and expressing thanks to those who choose Sociojenics are the pillars that support this venture. As we dive into a new year, let's collectively release the fear that hinders our progress and create a space for endless possibilities. Here's to a year of growth, success, and the fulfillment of dreams – both yours and mine.",
+      "Reach us: www.sociojenics.com",
+      "Follow us for social media tips @sociojenics on Instagram"
+    ]
   },
   {
     "slug": "template-how-to-write-a-tips-blog-post",
     "title": "How to Engage with your followers on Instagram: Instagram Tips To Grow Your Business",
     "cover": "/media/articles/asset-50.png",
-    "excerpt": "",
-    "blocks": []
+    "excerpt": "Are you wondering how to gain organic reach and newer followers? Read this Blog to find out!",
+    "blocks": [
+      "Are you wondering how to gain organic reach and newer followers? Read this Blog to find out!",
+      "After working in the digital marketing industry for nearly a decade and generating organic leads for my customers on a daily basis, I have derived these tricks to make the most of each platform and gain maximum organic engagement. Today I will be sharing 5 useful tips that can help you 2x your engagement on the Instagram platform.",
+      "Try these tips out and work on them on a daily basis and see your business grow!",
+      "Tip #1 - Engage with new accounts daily",
+      "I assure you guaranteed results if you follow this tip and engage with five to six new accounts daily on Instagram. Engaging with new accounts by following them, liking and connecting on their posts will help you reach the newer and potential target audience. Choose these new accounts as per your niche or relatively those who are your potential customers.",
+      "Interacting with new accounts will help you reach a wider audience and also grow your account.",
+      "This is how I got my coaching client new customers for her business.",
+      "Tip #2 - Create Engaging Stories",
+      "Storytelling sells! Instagram stories are fun, free & an effective way to keep your audience engaged, this will help your current followers engaged with your content and also help you understand what topics your audience prefers to connect to. First, focus on the views. Second, get creative with stickers!",
+      "\"",
+      "With over",
+      "500 million",
+      "people watching Instagram Stories every day, you want to get them involved and engaged with",
+      "your",
+      "business!",
+      "\"",
+      "Tip #3 - Make it personal",
+      "Create content that will connect with your audience, and share your personal experiences for them to relate and react! Know your audience and create for them - then focus on creating informative, valuable, educational, and visually appealing content.",
+      "Tip #4 - Create Relatable Memes",
+      "You heard it right! Memes are the best way to connect with your audience, create relatable memes and win your audience's heart. Memes are funny, creative, and relatable and 2022 is all about reliability. Regardless of your niche or industry there is an opportunity to create memes and grow your account.",
+      "Want more shares? Get those memes going and watch your reach grow!",
+      "Tip #5 - Use Hashtags #️⃣ that resonate with your content",
+      "Lastly, the trick to get the maximum engagement is by sharing relevant hashtags. using 30 hashtags still gets us the maximum reach. It is still one of the best tactics to reach newer audiences on Instagram. So without a doubt, hashtags must be a part of your engagement strategy.",
+      "Don’t Forget to Follow ✅️ @sociojenics on Instagram",
+      "Next time you’re planning and strategizing your content, try to incorporate these tips and watch the engagement roll in!"
+    ]
   }
 ];
