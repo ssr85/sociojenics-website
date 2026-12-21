@@ -80,6 +80,7 @@ const services = [
 const Services = () => {
     const [activeIndex, setActiveIndex] = useState(null);
     const hoverTimeoutRef = useRef(null); // debounce before opening
+    const cardRefs = useRef([]);
 
     const handleMouseEnter = (index) => {
         // Cancel any pending open for a different card
@@ -87,6 +88,24 @@ const Services = () => {
         // Small debounce (300ms) to avoid flickering on fast mouse moves
         hoverTimeoutRef.current = setTimeout(() => {
             setActiveIndex(index);
+            setTimeout(() => {
+                const el = cardRefs.current[index];
+                if (!el) return;
+                const rect = el.getBoundingClientRect();
+                const overflow = rect.bottom - (window.innerHeight - 56);
+                if (overflow > 0) {
+                    const startY = window.scrollY;
+                    const duration = 700;
+                    const startTime = performance.now();
+                    const easeOutCubic = (t) => 1 - Math.pow(1 - t, 3);
+                    const step = (now) => {
+                        const progress = Math.min((now - startTime) / duration, 1);
+                        window.scrollTo(0, startY + overflow * easeOutCubic(progress));
+                        if (progress < 1) requestAnimationFrame(step);
+                    };
+                    requestAnimationFrame(step);
+                }
+            }, 150);
         }, 300);
     };
 
@@ -130,6 +149,7 @@ const Services = () => {
                                         scale: { type: "spring", stiffness: 100, damping: 10, mass: 0.5 }
                                     }}
                                     viewport={{ once: true, margin: "-50px" }}
+                                    ref={(el) => (cardRefs.current[i] = el)}
                                     onMouseEnter={() => handleMouseEnter(i)}
                                     onMouseLeave={handleMouseLeave}
                                     onClick={() => handleClick(i)}
