@@ -1,5 +1,5 @@
 import { motion, AnimatePresence, useMotionValue, useSpring } from 'framer-motion'
-import { Phone, Menu, X } from 'lucide-react'
+import { Phone, Menu, X, Mail } from 'lucide-react'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { useEffect, useState } from 'react'
 
@@ -8,17 +8,21 @@ const Navbar = () => {
     const navigate = useNavigate()
     const isHome = location.pathname === '/'
     const [menuOpen, setMenuOpen] = useState(false)
+    const [showFloatingMail, setShowFloatingMail] = useState(false)
 
     // Opacity fade when CTA banner is in view
     const rawOpacity = useMotionValue(1)
     const opacity = useSpring(rawOpacity, { stiffness: 60, damping: 20 })
 
     useEffect(() => {
-        if (!isHome) { rawOpacity.set(1); return }
+        if (!isHome) { rawOpacity.set(1); setShowFloatingMail(false); return }
         const ctaEl = document.getElementById('cta-banner')
         if (!ctaEl) return
         const observer = new IntersectionObserver(
-            ([entry]) => rawOpacity.set(entry.isIntersecting ? 0 : 1),
+            ([entry]) => {
+                rawOpacity.set(entry.isIntersecting ? 0 : 1)
+                setShowFloatingMail(entry.isIntersecting)
+            },
             { threshold: 0.2 }
         )
         observer.observe(ctaEl)
@@ -182,6 +186,28 @@ const Navbar = () => {
                         onClick={() => setMenuOpen(false)}
                         className="fixed inset-0 z-30 md:hidden"
                     />
+                )}
+            </AnimatePresence>
+
+            {/* Floating circular envelope button when header fades out */}
+            <AnimatePresence>
+                {showFloatingMail && (
+                    <motion.div
+                        key="floating-mail"
+                        initial={{ opacity: 0, scale: 0.8 }}
+                        animate={{ opacity: 1, scale: 1 }}
+                        exit={{ opacity: 0, scale: 0.8 }}
+                        transition={{ duration: 0.25 }}
+                        className="fixed bottom-6 right-6 z-50"
+                    >
+                        <Link
+                            to="/contact"
+                            aria-label="Contact us"
+                            className="w-14 h-14 rounded-full bg-accent-pink text-white shadow-lg shadow-accent-pink/30 flex items-center justify-center hover:scale-110 transition-transform"
+                        >
+                            <Mail size={22} />
+                        </Link>
+                    </motion.div>
                 )}
             </AnimatePresence>
         </>

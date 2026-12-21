@@ -67,21 +67,21 @@ const Hero = () => {
                         animate={{ opacity: 1, x: 0 }}
                         transition={{ duration: 1, delay: 0.5 }}
                         style={{ opacity }}
-                        className="flex flex-col items-start text-left"
+                        className="flex flex-col items-start text-left md:pl-24 lg:pl-32"
                     >
-                        <span className="text-accent-pink font-bold tracking-[0.3em] uppercase text-sm mb-6 block">
+                        <span className="text-accent-pink font-bold tracking-[0.3em] uppercase text-xs mb-4 block">
                             The Future of Performance
                         </span>
-                        <h1 className="text-5xl lg:text-7xl xl:text-8xl font-black mb-8 leading-tight tracking-tighter">
+                        <h1 className="text-4xl lg:text-6xl xl:text-7xl font-black mb-6 leading-tight tracking-tighter">
                             Accelerate Your <br />
                             <span className="gradient-text">Digital Pulse.</span>
                         </h1>
-                        <p className="max-w-xl text-text-secondary text-lg xl:text-xl mb-12 leading-relaxed font-light">
+                        <p className="max-w-lg text-text-secondary text-base xl:text-lg mb-9 leading-relaxed font-light">
                             We combine cutting-edge technology with creative strategy to transform your brand's digital presence into a high-performance engine for growth.
                         </p>
-                        <div className="flex flex-col sm:flex-row gap-5">
-                            <Link to="/contact" className="btn-primary text-lg px-10 py-4 shadow-lg shadow-accent-pink/20 text-center">Start a Project</Link>
-                            <Link to="/success-stories" className="glass px-10 py-4 font-semibold hover:border-accent-pink transition-colors text-center">Success Stories</Link>
+                        <div className="flex flex-col sm:flex-row gap-4">
+                            <Link to="/contact" className="btn-primary text-base px-8 py-3.5 shadow-lg shadow-accent-pink/20 text-center">Start a Project</Link>
+                            <Link to="/success-stories" className="glass text-base px-8 py-3.5 font-semibold hover:border-accent-pink transition-colors text-center">Success Stories</Link>
                         </div>
                     </motion.div>
 
