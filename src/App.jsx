@@ -9,6 +9,7 @@ import Contact from './components/Contact'
 import CTABanner from './components/CTABanner'
 import HomeSuccessStories from './components/HomeSuccessStories'
 import PartnersTestimonials from './components/PartnersTestimonials'
+import HomeBlogSection from './components/HomeBlogSection'
 import Footer from './components/Footer'
 import SuccessStories from './pages/SuccessStories'
 import ContactPage from './pages/ContactPage'
@@ -39,6 +40,7 @@ function HomePage() {
         <Industries />
         <HomeSuccessStories />
         <PartnersTestimonials />
+        <HomeBlogSection />
         <Contact hideFormOnMobile />
       </main>
       <Footer />
