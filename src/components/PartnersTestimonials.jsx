@@ -13,16 +13,16 @@ const PartnersTestimonials = () => {
           <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight">
             Our Prestigious Partners
           </h2>
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4 items-center">
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-8 items-center">
             {partners.map((partner) => (
               <div
                 key={partner.name}
-                className="glass rounded-2xl p-4 h-20 flex items-center justify-center border border-white/10 hover:border-accent-pink/30 transition-colors"
+                className="group p-2 h-32 flex items-center justify-center"
               >
                 <img
                   src={partner.logo}
                   alt={partner.name}
-                  className="max-h-12 max-w-full object-contain rounded"
+                  className="max-h-24 max-w-full object-contain scale-125 brightness-110 contrast-125 drop-shadow-[0_0_12px_rgba(255,255,255,0.28)] group-hover:scale-[1.38] group-hover:drop-shadow-[0_0_18px_rgba(236,72,153,0.55)] transition-all duration-300"
                   loading="lazy"
                 />
               </div>
