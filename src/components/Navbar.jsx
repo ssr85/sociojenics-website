@@ -49,13 +49,14 @@ const Navbar = () => {
 
     return (
         <>
-            <motion.nav
-                initial={{ y: -100 }}
-                animate={{ y: 0 }}
-                transition={{ duration: 0.8, ease: 'easeOut' }}
-                style={{ opacity }}
-                className="fixed top-0 left-0 right-0 z-50 px-6 py-4 flex justify-between items-center glass m-6"
-            >
+            <div className="fixed top-0 left-0 right-0 z-50 px-6 pt-6 pointer-events-none">
+                <motion.nav
+                    initial={{ y: -100 }}
+                    animate={{ y: 0 }}
+                    transition={{ duration: 0.8, ease: 'easeOut' }}
+                    style={{ opacity }}
+                    className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center glass pointer-events-auto"
+                >
                 {/* Logo — text only, no icon */}
                 <Link
                     to="/"
@@ -108,6 +109,7 @@ const Navbar = () => {
                     </button>
                 </div>
             </motion.nav>
+            </div>
 
             {/* Mobile slide-down menu */}
             <AnimatePresence>
